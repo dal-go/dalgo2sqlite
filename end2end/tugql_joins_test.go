@@ -4,7 +4,7 @@ import (
 	"context"
 	"crypto/sha256"
 	"database/sql"
-	"encoding/json"
+	json "encoding/json/v2"
 	"errors"
 	"fmt"
 	"io"
@@ -202,7 +202,10 @@ func TestTugQLJoinNegativeFixtures(t *testing.T) {
 			if err != nil {
 				t.Fatal(err)
 			}
-			var want struct{ Category, Path string }
+			var want struct {
+				Category string `json:"category"`
+				Path     string `json:"path"`
+			}
 			if err := json.Unmarshal(expected, &want); err != nil {
 				t.Fatal(err)
 			}
