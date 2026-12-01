@@ -1,17 +1,17 @@
 module github.com/dal-go/dalgo2sqlite
 
-go 1.26.0
+go 1.27.0
 
 require (
-	github.com/dal-go/dalgo v0.104.1
-	github.com/dal-go/dalgo2sql v0.32.0
-	github.com/dal-go/record v0.1.5
+	github.com/dal-go/dalgo v0.104.3-0.20261201100404-9774060631db
+	github.com/dal-go/dalgo2sql v0.32.9
+	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	modernc.org/sqlite v1.63.0
 )
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
-	github.com/bits-and-blooms/bitset v1.24.6 // indirect
+	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/georgysavva/scany/v2 v2.1.4 // indirect
 	github.com/google/uuid v1.6.0 // indirect
