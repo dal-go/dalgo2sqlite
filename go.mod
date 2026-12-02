@@ -3,10 +3,10 @@ module github.com/dal-go/dalgo2sqlite
 go 1.27.0
 
 require (
-	github.com/dal-go/dalgo v0.104.3-0.20261201100404-9774060631db
+	github.com/dal-go/dalgo v0.104.3
 	github.com/dal-go/dalgo2sql v0.32.9
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
