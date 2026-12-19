@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/plans-index-specification
+format: https://specscore.org/plans-index-specification
 ---
 
 # Plans
@@ -17,4 +17,4 @@ This directory tracks implementation plans for the **dalgo2sqlite** repository.
 None at this time.
 
 ---
-*This document follows the https://specscore.md/plans-index-specification*
+*This document follows the https://specscore.org/plans-index-specification*

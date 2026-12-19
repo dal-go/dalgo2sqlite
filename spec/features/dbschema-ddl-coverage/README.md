@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implemented
 ---
 
 # Feature: dbschema + ddl + ConcurrencyAware Coverage for SQLite
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=explore) | [Edit](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=edit) | [Ask question](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=ask) | [Request change](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=explore) | [Edit](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=edit) | [Ask question](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=ask) | [Request change](https://specscore.studio/app/github.com/dal-go/dalgo2sqlite/spec/features/dbschema-ddl-coverage?op=request-change) |
 **Status:** Implemented
 **Source Ideas:** —
 **Source Idea:** —
@@ -376,4 +376,4 @@ No source Idea exists. The implicit assumptions this Feature commits to:
 - **`dalgo2sql.Database` exported surface.** The composition pattern (REQ:dalgo2sql-delegation) requires every `dal.DB` method to be reachable from outside the dalgo2sql package. Plan-time: audit; if any method is unexported, a small `dalgo2sql` follow-up Feature exports it (this Feature does NOT modify dalgo2sql but flags the gap if found).
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
